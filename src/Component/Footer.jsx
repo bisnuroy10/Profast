@@ -1,10 +1,10 @@
-import { NavLink } from "react-router";
+import { Link, NavLink } from "react-router";
 import LogoforFooter from "./LogoforFooter";
 
 
 const Footer = ()=>{
    const navElement =<> 
-  <div className="flex flex-col text-white lg:flex lg:flex-row lg:gap-7 text-[16px]">
+  <div className="flex flex-col gap-4 text-white lg:flex lg:flex-row lg:gap-7 text-[16px]">
 
   <NavLink to="/service" className={({isActive})=>(isActive ? "font-bold border-b-2" : "")}>Service</NavLink>
 
@@ -19,10 +19,10 @@ const Footer = ()=>{
   </>
   return(
     <>
-    <footer className="footer footer-horizontal footer-center bg-gray-800 text-base-content rounded p-10">
-    <div>
+    <footer className="footer footer-horizontal footer-center bg-gray-800 text-base-content rounded-t-2xl p-10">
+    <Link to="/">
       <LogoforFooter></LogoforFooter> 
-    </div>
+    </Link>
     <p className="text-center text-white">
       Enjoy fast, reliable parcel delivery with real-time tracking and zero hassle. From personal packages to business <br /> shipments — we deliver on time, every time.
     </p>

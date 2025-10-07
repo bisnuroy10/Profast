@@ -1,3 +1,5 @@
+import Header from "../Component/Header"
+
 const Service = ()=>{
   return(
     <>
